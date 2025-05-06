@@ -2,12 +2,14 @@ import { gql } from '@apollo/client';
 
 // Define GraphQL schema
 export const typeDefs = gql`
+  scalar DateTime
+
   type Item {
-    id: ID!
+    id: Int!
     name: String!
     category: String!
     status: String!
-    createdAt: String!
+    createdAt: DateTime!
   }
 
   type Query {

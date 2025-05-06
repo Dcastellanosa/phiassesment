@@ -4,11 +4,11 @@ import DataTable from '../organisms/DataTable';
 
 // Define the Item interface to match our GraphQL data
 interface Item {
-  id: string;
+  id: number;
   name: string;
   category: string;
   status: string;
-  createdAt: string;
+  createdAt: Date;
 }
 
 interface DataListTemplateProps {
