@@ -1,0 +1,73 @@
+// Mock data for our GraphQL resolver
+export const mockItems = [
+  {
+    id: '1',
+    name: 'Project Alpha',
+    category: 'Development',
+    status: 'Active',
+    createdAt: '2023-01-15T12:00:00Z',
+  },
+  {
+    id: '2',
+    name: 'Marketing Campaign',
+    category: 'Marketing',
+    status: 'Completed',
+    createdAt: '2023-02-20T14:30:00Z',
+  },
+  {
+    id: '3',
+    name: 'Customer Support Portal',
+    category: 'Support',
+    status: 'In Progress',
+    createdAt: '2023-03-05T09:15:00Z',
+  },
+  {
+    id: '4',
+    name: 'Database Migration',
+    category: 'IT Operations',
+    status: 'Pending',
+    createdAt: '2023-03-10T16:45:00Z',
+  },
+  {
+    id: '5',
+    name: 'Mobile App Redesign',
+    category: 'Design',
+    status: 'Active',
+    createdAt: '2023-04-02T10:20:00Z',
+  },
+  {
+    id: '6',
+    name: 'Sales Analytics Dashboard',
+    category: 'Analytics',
+    status: 'In Progress',
+    createdAt: '2023-04-15T11:00:00Z',
+  },
+  {
+    id: '7',
+    name: 'Security Audit',
+    category: 'Security',
+    status: 'Completed',
+    createdAt: '2023-05-01T13:30:00Z',
+  },
+  {
+    id: '8',
+    name: 'Content Management System',
+    category: 'Development',
+    status: 'Active',
+    createdAt: '2023-05-12T08:45:00Z',
+  },
+  {
+    id: '9',
+    name: 'User Onboarding Flow',
+    category: 'Design',
+    status: 'Pending',
+    createdAt: '2023-05-20T15:10:00Z',
+  },
+  {
+    id: '10',
+    name: 'API Gateway Implementation',
+    category: 'Development',
+    status: 'In Progress',
+    createdAt: '2023-06-01T09:00:00Z',
+  },
+]; 
