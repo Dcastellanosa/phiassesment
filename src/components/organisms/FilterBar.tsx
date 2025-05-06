@@ -25,7 +25,7 @@ const FilterBar: React.FC<FilterBarProps> = ({
   ];
 
   return (
-    <div className="bg-white p-4 mb-6 rounded-lg border border-gray-200">
+    <div className="bg-gray-800 p-4 mb-6 rounded-lg border border-gray-700">
       <div className="flex flex-col md:flex-row gap-4">
         <div className="flex-1">
           <SearchField

@@ -29,15 +29,15 @@ const Select: React.FC<SelectProps> = ({
     <select
       value={value}
       onChange={onChange}
-      className={`px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 ${className}`}
+      className={`px-3 py-2 bg-gray-800 text-gray-200 border border-gray-700 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 ${className}`}
       name={name}
       id={id}
     >
       {placeholder && (
-        <option value="">{placeholder}</option>
+        <option value="" className="bg-gray-800 text-gray-200">{placeholder}</option>
       )}
       {options.map((option) => (
-        <option key={option.value} value={option.value}>
+        <option key={option.value} value={option.value} className="bg-gray-800 text-gray-200">
           {option.label}
         </option>
       ))}

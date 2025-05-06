@@ -55,7 +55,7 @@ const DataListTemplate: React.FC<DataListTemplateProps> = ({
   if (loading) {
     return (
       <div className="flex items-center justify-center h-40">
-        <div className="text-lg text-gray-600">Loading data...</div>
+        <div className="text-lg text-gray-300">Loading data...</div>
       </div>
     );
   }
@@ -63,7 +63,7 @@ const DataListTemplate: React.FC<DataListTemplateProps> = ({
   // Handle error state
   if (error) {
     return (
-      <div className="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded">
+      <div className="bg-red-900 border-l-4 border-red-500 text-red-200 p-4 mb-6 rounded">
         <p>Error loading data: {error.message}</p>
       </div>
     );
@@ -71,7 +71,7 @@ const DataListTemplate: React.FC<DataListTemplateProps> = ({
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-2xl font-bold mb-6">Data List</h1>
+      <h1 className="text-2xl font-bold mb-6 text-gray-100">Data List</h1>
       
       <FilterBar
         nameFilter={nameFilter}
@@ -84,12 +84,12 @@ const DataListTemplate: React.FC<DataListTemplateProps> = ({
       {filteredItems.length > 0 ? (
         <DataTable data={filteredItems} />
       ) : (
-        <div className="bg-gray-100 p-6 text-center rounded">
-          <p className="text-gray-600">No matching items found.</p>
+        <div className="bg-gray-800 p-6 text-center rounded">
+          <p className="text-gray-300">No matching items found.</p>
         </div>
       )}
 
-      <div className="mt-4 text-sm text-gray-500">
+      <div className="mt-4 text-sm text-gray-400">
         Showing {filteredItems.length} of {items.length} items
       </div>
     </div>
