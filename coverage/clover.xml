@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1746497537117" clover="3.2.0">
+  <project timestamp="1746497537117" name="All files">
+    <metrics statements="461" coveredstatements="424" conditionals="46" coveredconditionals="39" methods="23" coveredmethods="18" elements="530" coveredelements="481" complexity="0" loc="461" ncloc="461" packages="9" files="17" classes="17"/>
+    <package name="ReactTestRipplenami">
+      <metrics statements="17" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="2" coveredmethods="0"/>
+      <file name="postcss.config.js" path="C:\Repos\ReactTestRipplenami\postcss.config.js">
+        <metrics statements="6" coveredstatements="0" conditionals="1" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="1" count="0" type="cond" truecount="0" falsecount="1"/>
+        <line num="2" count="0" type="stmt"/>
+        <line num="3" count="0" type="stmt"/>
+        <line num="4" count="0" type="stmt"/>
+        <line num="5" count="0" type="stmt"/>
+        <line num="6" count="0" type="stmt"/>
+      </file>
+      <file name="tailwind.config.js" path="C:\Repos\ReactTestRipplenami\tailwind.config.js">
+        <metrics statements="11" coveredstatements="0" conditionals="1" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="1" count="0" type="cond" truecount="0" falsecount="1"/>
+        <line num="2" count="0" type="stmt"/>
+        <line num="3" count="0" type="stmt"/>
+        <line num="4" count="0" type="stmt"/>
+        <line num="5" count="0" type="stmt"/>
+        <line num="6" count="0" type="stmt"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src">
+      <metrics statements="20" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="2" coveredmethods="0"/>
+      <file name="App.tsx" path="C:\Repos\ReactTestRipplenami\src\App.tsx">
+        <metrics statements="11" coveredstatements="0" conditionals="1" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="1" count="0" type="cond" truecount="0" falsecount="1"/>
+        <line num="2" count="0" type="stmt"/>
+        <line num="3" count="0" type="stmt"/>
+        <line num="4" count="0" type="stmt"/>
+        <line num="6" count="0" type="stmt"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="12" count="0" type="stmt"/>
+        <line num="14" count="0" type="stmt"/>
+      </file>
+      <file name="main.tsx" path="C:\Repos\ReactTestRipplenami\src\main.tsx">
+        <metrics statements="9" coveredstatements="0" conditionals="1" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="1" count="0" type="cond" truecount="0" falsecount="1"/>
+        <line num="2" count="0" type="stmt"/>
+        <line num="3" count="0" type="stmt"/>
+        <line num="4" count="0" type="stmt"/>
+        <line num="6" count="0" type="stmt"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.components.atoms">
+      <metrics statements="65" coveredstatements="65" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3"/>
+      <file name="Button.tsx" path="C:\Repos\ReactTestRipplenami\src\components\atoms\Button.tsx">
+        <metrics statements="16" coveredstatements="16" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="11" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="5" type="stmt"/>
+        <line num="14" count="5" type="stmt"/>
+        <line num="15" count="5" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="17" count="5" type="stmt"/>
+        <line num="18" count="5" type="stmt"/>
+        <line num="19" count="5" type="stmt"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="21" count="5" type="stmt"/>
+        <line num="23" count="5" type="stmt"/>
+        <line num="24" count="5" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="28" count="1" type="stmt"/>
+      </file>
+      <file name="Input.tsx" path="C:\Repos\ReactTestRipplenami\src\components\atoms\Input.tsx">
+        <metrics statements="22" coveredstatements="22" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="14" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="15" count="56" type="stmt"/>
+        <line num="16" count="56" type="stmt"/>
+        <line num="17" count="56" type="stmt"/>
+        <line num="18" count="56" type="stmt"/>
+        <line num="19" count="56" type="stmt"/>
+        <line num="20" count="56" type="stmt"/>
+        <line num="21" count="56" type="stmt"/>
+        <line num="22" count="56" type="stmt"/>
+        <line num="23" count="56" type="stmt"/>
+        <line num="24" count="56" type="stmt"/>
+        <line num="25" count="56" type="stmt"/>
+        <line num="26" count="56" type="stmt"/>
+        <line num="27" count="56" type="stmt"/>
+        <line num="28" count="56" type="stmt"/>
+        <line num="29" count="56" type="stmt"/>
+        <line num="30" count="56" type="stmt"/>
+        <line num="31" count="56" type="stmt"/>
+        <line num="32" count="56" type="stmt"/>
+        <line num="34" count="56" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+      </file>
+      <file name="Select.tsx" path="C:\Repos\ReactTestRipplenami\src\components\atoms\Select.tsx">
+        <metrics statements="27" coveredstatements="27" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="19" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="20" count="56" type="stmt"/>
+        <line num="21" count="56" type="stmt"/>
+        <line num="22" count="56" type="stmt"/>
+        <line num="23" count="56" type="stmt"/>
+        <line num="24" count="56" type="stmt"/>
+        <line num="25" count="56" type="stmt"/>
+        <line num="26" count="56" type="stmt"/>
+        <line num="27" count="56" type="stmt"/>
+        <line num="28" count="56" type="stmt"/>
+        <line num="29" count="56" type="stmt"/>
+        <line num="30" count="56" type="stmt"/>
+        <line num="31" count="56" type="stmt"/>
+        <line num="32" count="56" type="stmt"/>
+        <line num="33" count="56" type="stmt"/>
+        <line num="34" count="56" type="stmt"/>
+        <line num="36" count="56" type="stmt"/>
+        <line num="37" count="56" type="stmt"/>
+        <line num="39" count="56" type="cond" truecount="1" falsecount="0"/>
+        <line num="40" count="433" type="stmt"/>
+        <line num="41" count="433" type="stmt"/>
+        <line num="42" count="433" type="stmt"/>
+        <line num="43" count="56" type="stmt"/>
+        <line num="44" count="56" type="stmt"/>
+        <line num="46" count="56" type="stmt"/>
+        <line num="48" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.components.molecules">
+      <metrics statements="49" coveredstatements="49" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+      <file name="FilterSelect.tsx" path="C:\Repos\ReactTestRipplenami\src\components\molecules\FilterSelect.tsx">
+        <metrics statements="25" coveredstatements="25" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="18" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="19" count="56" type="stmt"/>
+        <line num="20" count="56" type="stmt"/>
+        <line num="21" count="56" type="stmt"/>
+        <line num="22" count="56" type="stmt"/>
+        <line num="23" count="56" type="stmt"/>
+        <line num="24" count="56" type="stmt"/>
+        <line num="25" count="56" type="stmt"/>
+        <line num="26" count="56" type="stmt"/>
+        <line num="27" count="56" type="stmt"/>
+        <line num="28" count="56" type="stmt"/>
+        <line num="29" count="56" type="stmt"/>
+        <line num="30" count="56" type="stmt"/>
+        <line num="32" count="56" type="stmt"/>
+        <line num="33" count="56" type="stmt"/>
+        <line num="34" count="56" type="stmt"/>
+        <line num="35" count="56" type="stmt"/>
+        <line num="36" count="56" type="stmt"/>
+        <line num="37" count="56" type="stmt"/>
+        <line num="38" count="56" type="stmt"/>
+        <line num="39" count="56" type="stmt"/>
+        <line num="41" count="56" type="stmt"/>
+        <line num="43" count="1" type="stmt"/>
+      </file>
+      <file name="SearchField.tsx" path="C:\Repos\ReactTestRipplenami\src\components\molecules\SearchField.tsx">
+        <metrics statements="24" coveredstatements="24" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="12" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="13" count="56" type="stmt"/>
+        <line num="14" count="56" type="stmt"/>
+        <line num="15" count="56" type="stmt"/>
+        <line num="16" count="56" type="stmt"/>
+        <line num="17" count="56" type="stmt"/>
+        <line num="18" count="56" type="stmt"/>
+        <line num="19" count="56" type="stmt"/>
+        <line num="20" count="56" type="stmt"/>
+        <line num="21" count="56" type="stmt"/>
+        <line num="22" count="56" type="stmt"/>
+        <line num="23" count="56" type="stmt"/>
+        <line num="25" count="56" type="stmt"/>
+        <line num="26" count="56" type="stmt"/>
+        <line num="27" count="56" type="stmt"/>
+        <line num="28" count="56" type="stmt"/>
+        <line num="29" count="56" type="stmt"/>
+        <line num="30" count="56" type="stmt"/>
+        <line num="31" count="56" type="stmt"/>
+        <line num="32" count="56" type="stmt"/>
+        <line num="34" count="56" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.components.organisms">
+      <metrics statements="121" coveredstatements="121" conditionals="16" coveredconditionals="16" methods="9" coveredmethods="9"/>
+      <file name="DataTable.tsx" path="C:\Repos\ReactTestRipplenami\src\components\organisms\DataTable.tsx">
+        <metrics statements="83" coveredstatements="83" conditionals="12" coveredconditionals="12" methods="6" coveredmethods="6"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="25" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="27" count="67" type="stmt"/>
+        <line num="30" count="67" type="stmt"/>
+        <line num="33" count="67" type="stmt"/>
+        <line num="34" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="35" count="67" type="stmt"/>
+        <line num="36" count="67" type="stmt"/>
+        <line num="37" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="38" count="67" type="stmt"/>
+        <line num="39" count="67" type="stmt"/>
+        <line num="40" count="67" type="stmt"/>
+        <line num="41" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="42" count="67" type="stmt"/>
+        <line num="43" count="67" type="stmt"/>
+        <line num="44" count="67" type="stmt"/>
+        <line num="45" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="46" count="67" type="stmt"/>
+        <line num="47" count="67" type="stmt"/>
+        <line num="48" count="67" type="stmt"/>
+        <line num="49" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="50" count="67" type="stmt"/>
+        <line num="51" count="67" type="stmt"/>
+        <line num="52" count="67" type="stmt"/>
+        <line num="53" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="54" count="67" type="stmt"/>
+        <line num="55" count="67" type="stmt"/>
+        <line num="56" count="67" type="stmt"/>
+        <line num="57" count="67" type="stmt"/>
+        <line num="60" count="67" type="stmt"/>
+        <line num="61" count="67" type="stmt"/>
+        <line num="62" count="67" type="stmt"/>
+        <line num="63" count="67" type="stmt"/>
+        <line num="64" count="67" type="stmt"/>
+        <line num="65" count="67" type="stmt"/>
+        <line num="66" count="67" type="stmt"/>
+        <line num="67" count="67" type="stmt"/>
+        <line num="68" count="67" type="stmt"/>
+        <line num="69" count="67" type="stmt"/>
+        <line num="71" count="67" type="stmt"/>
+        <line num="72" count="67" type="stmt"/>
+        <line num="73" count="67" type="stmt"/>
+        <line num="74" count="67" type="stmt"/>
+        <line num="75" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="76" count="67" type="stmt"/>
+        <line num="77" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="78" count="335" type="stmt"/>
+        <line num="79" count="335" type="stmt"/>
+        <line num="80" count="335" type="stmt"/>
+        <line num="81" count="335" type="stmt"/>
+        <line num="83" count="335" type="stmt"/>
+        <line num="84" count="335" type="stmt"/>
+        <line num="85" count="335" type="stmt"/>
+        <line num="86" count="335" type="stmt"/>
+        <line num="87" count="335" type="stmt"/>
+        <line num="88" count="335" type="stmt"/>
+        <line num="89" count="335" type="stmt"/>
+        <line num="90" count="335" type="stmt"/>
+        <line num="91" count="335" type="cond" truecount="1" falsecount="0"/>
+        <line num="92" count="335" type="stmt"/>
+        <line num="93" count="335" type="stmt"/>
+        <line num="94" count="67" type="stmt"/>
+        <line num="95" count="67" type="stmt"/>
+        <line num="96" count="67" type="stmt"/>
+        <line num="97" count="67" type="stmt"/>
+        <line num="98" count="67" type="stmt"/>
+        <line num="99" count="67" type="cond" truecount="1" falsecount="0"/>
+        <line num="100" count="277" type="stmt"/>
+        <line num="101" count="277" type="cond" truecount="1" falsecount="0"/>
+        <line num="102" count="1385" type="stmt"/>
+        <line num="103" count="1385" type="stmt"/>
+        <line num="104" count="1385" type="stmt"/>
+        <line num="106" count="1385" type="stmt"/>
+        <line num="107" count="1385" type="stmt"/>
+        <line num="108" count="277" type="stmt"/>
+        <line num="109" count="277" type="stmt"/>
+        <line num="110" count="67" type="stmt"/>
+        <line num="111" count="67" type="stmt"/>
+        <line num="112" count="67" type="stmt"/>
+        <line num="113" count="67" type="stmt"/>
+        <line num="115" count="67" type="stmt"/>
+        <line num="117" count="1" type="stmt"/>
+      </file>
+      <file name="FilterBar.tsx" path="C:\Repos\ReactTestRipplenami\src\components\organisms\FilterBar.tsx">
+        <metrics statements="38" coveredstatements="38" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="14" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="15" count="56" type="stmt"/>
+        <line num="16" count="56" type="stmt"/>
+        <line num="17" count="56" type="stmt"/>
+        <line num="18" count="56" type="stmt"/>
+        <line num="19" count="56" type="stmt"/>
+        <line num="20" count="56" type="stmt"/>
+        <line num="22" count="56" type="stmt"/>
+        <line num="23" count="56" type="stmt"/>
+        <line num="24" count="56" type="cond" truecount="1" falsecount="0"/>
+        <line num="25" count="56" type="stmt"/>
+        <line num="27" count="56" type="stmt"/>
+        <line num="28" count="56" type="stmt"/>
+        <line num="29" count="56" type="stmt"/>
+        <line num="30" count="56" type="stmt"/>
+        <line num="31" count="56" type="stmt"/>
+        <line num="32" count="56" type="stmt"/>
+        <line num="33" count="56" type="stmt"/>
+        <line num="34" count="56" type="stmt"/>
+        <line num="35" count="56" type="cond" truecount="1" falsecount="0"/>
+        <line num="36" count="56" type="stmt"/>
+        <line num="37" count="56" type="stmt"/>
+        <line num="38" count="56" type="stmt"/>
+        <line num="39" count="56" type="stmt"/>
+        <line num="40" count="56" type="stmt"/>
+        <line num="41" count="56" type="stmt"/>
+        <line num="42" count="56" type="stmt"/>
+        <line num="43" count="56" type="cond" truecount="1" falsecount="0"/>
+        <line num="44" count="56" type="stmt"/>
+        <line num="45" count="56" type="stmt"/>
+        <line num="46" count="56" type="stmt"/>
+        <line num="47" count="56" type="stmt"/>
+        <line num="48" count="56" type="stmt"/>
+        <line num="50" count="56" type="stmt"/>
+        <line num="52" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.components.pages">
+      <metrics statements="27" coveredstatements="27" conditionals="2" coveredconditionals="1" methods="1" coveredmethods="1"/>
+      <file name="ItemListPage.tsx" path="C:\Repos\ReactTestRipplenami\src\components\pages\ItemListPage.tsx">
+        <metrics statements="27" coveredstatements="27" conditionals="2" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="7" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="11" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="5" type="stmt"/>
+        <line num="14" count="5" type="stmt"/>
+        <line num="15" count="5" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="17" count="5" type="stmt"/>
+        <line num="18" count="5" type="stmt"/>
+        <line num="19" count="5" type="stmt"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="21" count="5" type="stmt"/>
+        <line num="22" count="5" type="cond" truecount="0" falsecount="1"/>
+        <line num="23" count="5" type="stmt"/>
+        <line num="24" count="5" type="stmt"/>
+        <line num="25" count="5" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="27" count="5" type="stmt"/>
+        <line num="28" count="5" type="stmt"/>
+        <line num="29" count="5" type="stmt"/>
+        <line num="31" count="5" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.components.templates">
+      <metrics statements="57" coveredstatements="57" conditionals="16" coveredconditionals="14" methods="1" coveredmethods="1"/>
+      <file name="DataListTemplate.tsx" path="C:\Repos\ReactTestRipplenami\src\components\templates\DataListTemplate.tsx">
+        <metrics statements="57" coveredstatements="57" conditionals="16" coveredconditionals="14" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="21" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="22" count="53" type="stmt"/>
+        <line num="23" count="53" type="stmt"/>
+        <line num="24" count="53" type="stmt"/>
+        <line num="25" count="53" type="stmt"/>
+        <line num="27" count="53" type="stmt"/>
+        <line num="28" count="53" type="stmt"/>
+        <line num="31" count="53" type="cond" truecount="1" falsecount="0"/>
+        <line num="32" count="12" type="cond" truecount="0" falsecount="1"/>
+        <line num="33" count="12" type="cond" truecount="1" falsecount="0"/>
+        <line num="34" count="53" type="stmt"/>
+        <line num="37" count="53" type="cond" truecount="1" falsecount="0"/>
+        <line num="38" count="53" type="cond" truecount="0" falsecount="1"/>
+        <line num="40" count="53" type="cond" truecount="1" falsecount="0"/>
+        <line num="42" count="530" type="cond" truecount="1" falsecount="0"/>
+        <line num="43" count="390" type="stmt"/>
+        <line num="46" count="530" type="cond" truecount="1" falsecount="0"/>
+        <line num="47" count="40" type="stmt"/>
+        <line num="50" count="530" type="cond" truecount="1" falsecount="0"/>
+        <line num="51" count="53" type="stmt"/>
+        <line num="52" count="53" type="stmt"/>
+        <line num="55" count="53" type="cond" truecount="1" falsecount="0"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="57" count="1" type="stmt"/>
+        <line num="58" count="1" type="stmt"/>
+        <line num="59" count="1" type="stmt"/>
+        <line num="61" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="64" count="53" type="cond" truecount="1" falsecount="0"/>
+        <line num="65" count="1" type="stmt"/>
+        <line num="66" count="1" type="stmt"/>
+        <line num="67" count="1" type="stmt"/>
+        <line num="68" count="1" type="stmt"/>
+        <line num="70" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="72" count="51" type="stmt"/>
+        <line num="73" count="51" type="stmt"/>
+        <line num="74" count="51" type="stmt"/>
+        <line num="76" count="51" type="stmt"/>
+        <line num="77" count="51" type="stmt"/>
+        <line num="78" count="51" type="stmt"/>
+        <line num="79" count="51" type="stmt"/>
+        <line num="80" count="51" type="stmt"/>
+        <line num="81" count="51" type="stmt"/>
+        <line num="82" count="51" type="stmt"/>
+        <line num="84" count="51" type="cond" truecount="1" falsecount="0"/>
+        <line num="85" count="37" type="cond" truecount="1" falsecount="0"/>
+        <line num="87" count="14" type="stmt"/>
+        <line num="88" count="14" type="stmt"/>
+        <line num="89" count="14" type="stmt"/>
+        <line num="92" count="53" type="stmt"/>
+        <line num="93" count="53" type="stmt"/>
+        <line num="94" count="53" type="stmt"/>
+        <line num="95" count="53" type="stmt"/>
+        <line num="97" count="53" type="stmt"/>
+        <line num="99" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.graphql">
+      <metrics statements="97" coveredstatements="97" conditionals="1" coveredconditionals="1" methods="2" coveredmethods="1"/>
+      <file name="apolloClient.tsx" path="C:\Repos\ReactTestRipplenami\src\graphql\apolloClient.tsx">
+        <metrics statements="22" coveredstatements="22" conditionals="1" coveredconditionals="1" methods="2" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="23" count="1" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="28" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="29" count="5" type="stmt"/>
+        <line num="30" count="5" type="stmt"/>
+      </file>
+      <file name="mockData.ts" path="C:\Repos\ReactTestRipplenami\src\graphql\mockData.ts">
+        <metrics statements="72" coveredstatements="72" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="23" count="1" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="27" count="1" type="stmt"/>
+        <line num="28" count="1" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="30" count="1" type="stmt"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="32" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="35" count="1" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="38" count="1" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="41" count="1" type="stmt"/>
+        <line num="42" count="1" type="stmt"/>
+        <line num="43" count="1" type="stmt"/>
+        <line num="44" count="1" type="stmt"/>
+        <line num="45" count="1" type="stmt"/>
+        <line num="46" count="1" type="stmt"/>
+        <line num="47" count="1" type="stmt"/>
+        <line num="48" count="1" type="stmt"/>
+        <line num="49" count="1" type="stmt"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="52" count="1" type="stmt"/>
+        <line num="53" count="1" type="stmt"/>
+        <line num="54" count="1" type="stmt"/>
+        <line num="55" count="1" type="stmt"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="57" count="1" type="stmt"/>
+        <line num="58" count="1" type="stmt"/>
+        <line num="59" count="1" type="stmt"/>
+        <line num="60" count="1" type="stmt"/>
+        <line num="61" count="1" type="stmt"/>
+        <line num="62" count="1" type="stmt"/>
+        <line num="63" count="1" type="stmt"/>
+        <line num="64" count="1" type="stmt"/>
+        <line num="65" count="1" type="stmt"/>
+        <line num="66" count="1" type="stmt"/>
+        <line num="67" count="1" type="stmt"/>
+        <line num="68" count="1" type="stmt"/>
+        <line num="69" count="1" type="stmt"/>
+        <line num="70" count="1" type="stmt"/>
+        <line num="71" count="1" type="stmt"/>
+        <line num="72" count="1" type="stmt"/>
+        <line num="73" count="1" type="stmt"/>
+      </file>
+      <file name="schema.ts" path="C:\Repos\ReactTestRipplenami\src\graphql\schema.ts">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="ReactTestRipplenami.src.test">
+      <metrics statements="8" coveredstatements="8" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+      <file name="test-utils.tsx" path="C:\Repos\ReactTestRipplenami\src\test\test-utils.tsx">
+        <metrics statements="8" coveredstatements="8" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="6" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="7" count="5" type="stmt"/>
+        <line num="8" count="5" type="stmt"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
