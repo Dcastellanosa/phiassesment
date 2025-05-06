@@ -11,9 +11,7 @@ import type { SortingState } from '@tanstack/react-table';
 // Define the Item interface to match our GraphQL data
 interface Item {
   id: number;
-  name: string;
   category: string;
-  status: string;
   createdAt: Date;
 }
 
@@ -36,16 +34,8 @@ const DataTable: React.FC<DataTableProps> = ({ data }) => {
         header: 'ID',
         cell: info => info.getValue(),
       }),
-      columnHelper.accessor('name', {
-        header: 'Name',
-        cell: info => info.getValue(),
-      }),
       columnHelper.accessor('category', {
         header: 'Category',
-        cell: info => info.getValue(),
-      }),
-      columnHelper.accessor('status', {
-        header: 'Status',
         cell: info => info.getValue(),
       }),
       columnHelper.accessor('createdAt', {

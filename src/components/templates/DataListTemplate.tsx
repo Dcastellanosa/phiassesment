@@ -5,9 +5,7 @@ import DataTable from '../organisms/DataTable';
 // Define the Item interface to match our GraphQL data
 interface Item {
   id: number;
-  name: string;
   category: string;
-  status: string;
   createdAt: Date;
 }
 
@@ -17,36 +15,32 @@ interface DataListTemplateProps {
   error?: any;
 }
 
-// DataListTemplate template component that combines FilterBar and DataTable
+
 const DataListTemplate: React.FC<DataListTemplateProps> = ({
   items,
   loading,
   error,
 }) => {
-  // State for filters
   const [nameFilter, setNameFilter] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('');
 
-  // Extract unique categories from items
+  // Challenge 4
   const categories = useMemo(() => {
     if (!items) return [];
-    return Array.from(new Set(items.map(item => item.category))).sort();
+    return [];
   }, [items]);
 
-  // Apply filters to items
+  // Challenge 3
   const filteredItems = useMemo(() => {
     if (!items) return [];
     
     return items.filter(item => {
       // Apply name filter (case-insensitive)
-      const nameMatches = !nameFilter || 
-        item.name.toLowerCase().includes(nameFilter.toLowerCase());
+      const nameMatches = !nameFilter || false;
       
-      // Apply category filter
       const categoryMatches = !categoryFilter || 
         item.category === categoryFilter;
       
-      // Item must match both filters
       return nameMatches && categoryMatches;
     });
   }, [items, nameFilter, categoryFilter]);

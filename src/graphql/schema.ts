@@ -6,10 +6,8 @@ export const typeDefs = gql`
 
   type Item {
     id: Int!
-    name: String!
     category: String!
-    status: String!
-    createdAt: DateTime!
+    createdAt: String!
   }
 
   type Query {
@@ -22,9 +20,7 @@ export const GET_ITEMS = gql`
   query GetItems {
     items {
       id
-      name
       category
-      status
       createdAt
     }
   }

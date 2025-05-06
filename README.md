@@ -1,82 +1,40 @@
-# GraphQL Data Table App
+# 🧪 React Assessment - Data Table with Filters
 
-A React application that demonstrates the use of Apollo Client with GraphQL, displaying data in an interactive table with filtering capabilities.
+Welcome to the React Assessment!
 
-## Features
+This project contains a basic React application that renders a table using data fetched via a GraphQL query. However, there are a few issues and missing features that you'll need to solve as part of this challenge.
 
-- Apollo Client setup with mocked GraphQL data
-- GraphQL query to fetch list of items
-- Interactive data table using @tanstack/react-table
-- Filter data by name (text search) and category (dropdown)
-- Frontend filtering with React hooks
-- Organized using Atomic Design principles
-- Styled with Tailwind CSS
+## 🧩 Objectives
 
-## Project Structure
+Your task is to complete the following challenges:
 
-```
-src/
-  ├── components/
-  │   ├── atoms/          # Basic building blocks
-  │   │   ├── Button.tsx
-  │   │   ├── Input.tsx
-  │   │   └── Select.tsx
-  │   ├── molecules/      # Combinations of atoms
-  │   │   ├── SearchField.tsx
-  │   │   └── FilterSelect.tsx
-  │   ├── organisms/      # Complex UI components
-  │   │   ├── DataTable.tsx
-  │   │   └── FilterBar.tsx
-  │   ├── templates/      # Page layouts
-  │   │   └── DataListTemplate.tsx
-  │   └── pages/          # Full pages
-  │       └── ItemListPage.tsx
-  ├── graphql/
-  │   ├── apolloClient.ts  # Apollo Client setup
-  │   ├── mockData.ts      # Mock data for GraphQL
-  │   └── schema.ts        # GraphQL schema and queries
-  ├── App.tsx
-  └── main.tsx
-```
+### 1. 🐞 Fix the Application Error
 
-## Getting Started
+The app currently fails to run properly. Your first step is to **identify the root cause** of the error and implement a solution to make the application start successfully.
 
-### Prerequisites
+### 2. 🧱 Display All Required Data in the Table
 
-- Node.js (version 16+)
-- npm or yarn
+The table is currently missing important columns. Based on the data structure, add the missing parameters to the table in the correct order:
+- `id`
+- `name`
+- `category`
+- `status`
+- `createdAt`
 
-### Installation
+Ensure the new columns are visible and show the correct values.
 
-1. Clone the repository
-2. Install dependencies:
+### 3. 🔍 Add a Text Filter by Name
 
-```
-npm install
-```
+Implement a **text-based filter** that allows users to search the table by the `name` field. The filtering should be case-insensitive and update the results as the user types.
 
-### Running the Application
+### 4. 🧪 Add a Category Filter
 
-Start the development server:
+Add a **category filter**, which can be a dropdown to filter rows based on the `category` field. Users should be able to apply this filter independently or in combination with the name filter.
 
-```
-npm run dev
-```
+## ✅ Submission Criteria
 
-The application will be available at `http://localhost:5173/`
+- The application must run without errors.
+- Clean and readable code.
+- Bonus points for responsive layout and clean UI/UX.
 
-### Building for Production
-
-```
-npm run build
-```
-
-## Technologies Used
-
-- React
-- TypeScript
-- Apollo Client
-- GraphQL
-- @tanstack/react-table
-- Tailwind CSS
-- Vite
+## 📁 Project Structure (Suggested)
